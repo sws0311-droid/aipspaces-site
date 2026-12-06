@@ -1,0 +1,6 @@
+{
+  "name": "aip-ops",
+  "version": "1.0.0",
+  "description": "AIP 그룹 AI 회사 운영: 7개 부서 에이전트와 command-center, 인스타 카드뉴스·숏폼 광고 영상, AIP 브랜드 문구 규칙, 업그레이드 요청을 스스로 반영하는 capability-upgrade",
+  "author": { "name": "AIP Property" }
+}

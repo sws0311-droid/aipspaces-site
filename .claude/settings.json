@@ -22,14 +22,35 @@
     "PreToolUse": [
       {
         "matcher": "Edit|Write|MultiEdit",
-        "hooks": [{ "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard_verification.py\"" }]
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard_verification.py\""
+          }
+        ]
       }
     ],
     "PostToolUse": [
       {
         "matcher": "Edit|Write|MultiEdit",
-        "hooks": [{ "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/check_site.py\" --hook" }]
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/check_site.py\" --hook"
+          }
+        ]
       }
     ]
+  },
+  "enabledPlugins": {
+    "aip-ops@aip": true
+  },
+  "extraKnownMarketplaces": {
+    "aip": {
+      "source": {
+        "source": "directory",
+        "path": "/home/user/aipspaces-site"
+      }
+    }
   }
 }

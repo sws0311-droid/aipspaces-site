@@ -28,3 +28,9 @@
 
 ## 세부 규칙
 `.claude/rules/` 참고 — html-css, seo, images, copy-ko.
+
+## AI 회사 운영 · 자가 업그레이드 (항상 적용)
+- 이 저장소는 `aip-ops` 플러그인(`plugins/aip-ops/`)을 자동으로 켭니다. 능력 목록과 업그레이드 기록: `plugins/aip-ops/CAPABILITIES.md`.
+- 사용자 = CEO. 여러 부서가 걸린 일은 `aip-ops:command-center`로 부서 에이전트에 나눠 맡깁니다. 외부 행동(발송·게시·결제·배포)은 초안까지만, 승인 후 실행.
+- 사용자가 능력 업그레이드를 요청하거나 Claude 활용 팁·스크린샷을 공유하면 **다시 묻지 말고** `aip-ops:capability-upgrade` 절차로 플러그인에 반영 → 기록 → 커밋·푸시합니다.
+- 카드뉴스는 `aip-ops:cardnews`, 광고 영상은 `aip-ops:ad-video`, 대외 문구는 `aip-ops:brand-voice`.

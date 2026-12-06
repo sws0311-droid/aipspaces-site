@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "sed -n '1,/^## 업그레이드 기록/p' \"${CLAUDE_PLUGIN_ROOT}/CAPABILITIES.md\"" }
+        ]
+      }
+    ]
+  }
+}

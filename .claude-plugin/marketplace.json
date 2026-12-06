@@ -1,0 +1,16 @@
+{
+  "name": "aip",
+  "owner": {
+    "name": "AIP Property"
+  },
+  "plugins": [
+    {
+      "name": "aip-ops",
+      "source": "./plugins/aip-ops",
+      "description": "AIP 그룹(Property·Travel·Spaces) AI 회사 운영 플러그인 — 부서 에이전트, 카드뉴스·광고영상, 브랜드 문구, 자가 업그레이드"
+    }
+  ],
+  "metadata": {
+    "description": "AIP 그룹 사내 Claude Code 플러그인"
+  }
+}
